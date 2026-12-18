@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Favorite Music</title>
+    <style>
+        body {
+            background-color: lightblue;
+            font-family: Arial;
+            text-align: center;
+        }
+        h1 {
+            color: darkblue;
+        }
+        #music {
+            font-size: 40px;
+            position: relative;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>My Favorite Music</h1>
+    <p>Welcome to my music website!</p>
+
+    <iframe width="560" height="315"
+        src="https://www.youtube.com/embed/kJQP7kiw5Fk"
+        title="Music Video"
+        allowfullscreen>
+    </iframe>
+
+    <p id="music">🎵</p>
+
+    <button onclick="animateMusic()">
+        Start Animation
+    </button>
+
+    <script>
+        function animateMusic() {
+            document.getElementById("music").animate(
+                [
+                    { transform: "translateX(-100px)" },
+                    { transform: "translateX(100px)" }
+                ],
+                {
+                    duration: 1000,
+                    iterations: Infinity,
+                    direction: "alternate"
+                }
+            );
+        }
+    </script>
+
+</body>
+</html>
